@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.13.0"
+  version: "0.14.0"
 
 package:
   name: onnx-asr
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/onnx-asr/onnx_asr-${{ version }}.tar.gz
-  sha256: e095c2c4c45ed6f910e50a2d98ee40f2d99a1e7bdeb4a2355e83c14a19083fd1
+  sha256: 92739a7e2d48e27443bfe8d6eb2d308e0beea842ee32baf342fa22c11921b5d0
 
 build:
   number: 0
