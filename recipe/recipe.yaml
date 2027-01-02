@@ -13,7 +13,7 @@ source:
   sha256: 92739a7e2d48e27443bfe8d6eb2d308e0beea842ee32baf342fa22c11921b5d0
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
@@ -32,7 +32,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - numpy >=1.22.4
-    - onnxruntime >=1.18.1,!=1.24.1,<1.25
+    - onnxruntime >=1.18.1
     - typing_extensions >=4.6.0
 
 tests:
